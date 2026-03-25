@@ -18,6 +18,9 @@ app.put('/users', (req, res) => {
         data: data
     });
 });
+app.get('/aboutffffff', function(req, res) {
+    res.send('Hello Express 1');
+});
 app.listen(3000, function(){
     console.log('Server running on port 3000');
 });
